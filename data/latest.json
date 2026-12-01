@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-01T02:05:03.674268+00:00",
+  "generated_at": "2026-12-01T09:10:17.056580+00:00",
   "source_timezone": "Australia/Sydney",
   "window": {
     "start": "2026-10-20",
@@ -7,6 +7,232 @@
   },
   "overnight_sleep_complete": true,
   "activities": [
+    {
+      "activityId": 25252830021,
+      "activityName": "Sydney - W11 Tue Easy Run #2 - 7.5km Easy",
+      "startTimeLocal": "2026-12-01 16:53:50",
+      "startTimeGMT": "2026-12-01 05:53:50",
+      "activityType": {
+        "typeId": 1,
+        "typeKey": "running",
+        "parentTypeId": 17,
+        "isHidden": false,
+        "restricted": false,
+        "trimmable": true
+      },
+      "eventType": {
+        "typeId": 9,
+        "typeKey": "uncategorized",
+        "sortOrder": 10
+      },
+      "isFavorite": false,
+      "isPR": false,
+      "isAutoCalcCalories": false,
+      "isParent": false,
+      "distance": 7748.52001953125,
+      "duration": 2852.51904296875,
+      "elapsedDuration": 2852.51904296875,
+      "movingDuration": 2848.4539794921875,
+      "elevationGain": 84.47999998927116,
+      "elevationLoss": 62.610000014305115,
+      "averageSpeed": 2.7160000801086426,
+      "maxSpeed": 4.749000072479248,
+      "startLatitude": -33.91156068071723,
+      "startLongitude": 151.13973308354616,
+      "hasPolyline": true,
+      "hasImages": false,
+      "ownerId": 48013387,
+      "ownerDisplayName": "nelson.tam",
+      "ownerFullName": "Nelson Tam",
+      "ownerProfileImageUrlSmall": "https://s3.amazonaws.com/garmin-connect-prod/profile_images/ed00be07-04a0-4c2e-9f60-8581c151b457-48013387.png",
+      "ownerProfileImageUrlMedium": "https://s3.amazonaws.com/garmin-connect-prod/profile_images/20701414-8430-408f-b683-f451ab6097cf-48013387.png",
+      "ownerProfileImageUrlLarge": "https://s3.amazonaws.com/garmin-connect-prod/profile_images/4456667e-f060-4efc-ba70-8e9a24430200-48013387.png",
+      "calories": 504.0,
+      "bmrCalories": 61.0,
+      "averageHR": 142.0,
+      "maxHR": 165.0,
+      "averageRunningCadenceInStepsPerMinute": 159.609375,
+      "maxRunningCadenceInStepsPerMinute": 177.0,
+      "steps": 7584,
+      "userRoles": [
+        "SCOPE_ATP_READ",
+        "SCOPE_COMMUNITY_COURSE_ADMIN_READ",
+        "SCOPE_GCX_KID_WRITE",
+        "SCOPE_CIQ_APPSTORE_SERVICES_CREATE",
+        "SCOPE_DT_ACTIVE_INTELLIGENCE_READ",
+        "SCOPE_COMMUNITY_COURSE_WRITE",
+        "SCOPE_GCX_KID_ADMIN_READ",
+        "SCOPE_CONNECT_WEB_TEMPLATE_RENDER",
+        "SCOPE_ACTIVITY_DETECTION_READ",
+        "SCOPE_OMT_SUBSCRIPTION_ADMIN_READ",
+        "SCOPE_DI_OAUTH_2_MANAGED_STATUS_ADMIN_WRITE",
+        "SCOPE_CONNECT_READ",
+        "SCOPE_GCX_PET_READ",
+        "SCOPE_GOLF_API_READ",
+        "SCOPE_DI_OAUTH_2_DEVICE_REVOCATION_WRITE",
+        "SCOPE_GCX_PET_WRITE",
+        "SCOPE_DI_OAUTH_2_CREATE_DI_USER",
+        "SCOPE_DIVE_API_WRITE",
+        "SCOPE_DIVE_API_READ",
+        "SCOPE_DI_OAUTH_2_CLIENT_READ",
+        "SCOPE_CONNECT_WRITE",
+        "SCOPE_CONNECT_MCT_DAILY_LOG_READ",
+        "SCOPE_CONNECT_API_CREATE_UPDATE_USER",
+        "SCOPE_MESSAGE_GENERATION_READ",
+        "SCOPE_DI_OAUTH_2_CLIENT_REVOCATION_ADMIN",
+        "SCOPE_GCS_RACEINSIGHTS_ADMIN_READ",
+        "SCOPE_GCX_PET_ADMIN_READ",
+        "SCOPE_CONNECT_NON_SOCIAL_SHARED_READ",
+        "SCOPE_DI_OAUTH_2_PRERELEASE_PERMISSIONS_ADMIN_WRITE",
+        "SCOPE_DI_OAUTH_2_TOKEN_ADMIN",
+        "SCOPE_ATP_WRITE",
+        "SCOPE_GCX_KID_READ",
+        "ROLE_CONNECTUSER",
+        "ROLE_FITNESS_USER",
+        "ROLE_WELLNESS_USER",
+        "ROLE_OUTDOOR_USER",
+        "ROLE_CONNECT_2_USER",
+        "ROLE_GARMIN_USER",
+        "ROLE_GCM_USER"
+      ],
+      "privacy": {
+        "typeId": 4,
+        "typeKey": "groups"
+      },
+      "userPro": false,
+      "hasVideo": false,
+      "isPurposeful": false,
+      "timeZoneId": 140,
+      "beginTimestamp": 1796104430000,
+      "sportTypeId": 1,
+      "avgPower": 260.0,
+      "maxPower": 435.0,
+      "aerobicTrainingEffect": 3.200000047683716,
+      "anaerobicTrainingEffect": 0.0,
+      "normPower": 265.0,
+      "avgVerticalOscillation": 9.580000305175782,
+      "avgGroundContactTime": 283.0,
+      "avgStrideLength": 102.30000000000001,
+      "vO2MaxValue": 52.0,
+      "avgVerticalRatio": 9.380000114440918,
+      "workoutId": 1777753706,
+      "deviceId": 3403878522,
+      "minTemperature": 23.0,
+      "maxTemperature": 27.0,
+      "minElevation": -0.800000011920929,
+      "maxElevation": 39.79999923706055,
+      "avgElevation": 9.58534362206306,
+      "maxDoubleCadence": 177.0,
+      "isElevationCorrected": false,
+      "isDecoDive": false,
+      "summarizedDiveInfo": {
+        "summarizedDiveGases": []
+      },
+      "maxVerticalSpeed": 1.2000007629394531,
+      "manufacturer": "GARMIN",
+      "locationName": "Sydney",
+      "lapCount": 9,
+      "endLatitude": -33.89259888790548,
+      "endLongitude": 151.09025965444744,
+      "isAtpActivity": false,
+      "waterEstimated": 754.0,
+      "minRespirationRate": 19.530000686645508,
+      "maxRespirationRate": 43.65999984741211,
+      "avgRespirationRate": 35.11000061035156,
+      "trainingEffectLabel": "AEROBIC_BASE",
+      "activityTrainingLoad": 101.31356811523438,
+      "minActivityLapDuration": 89.125,
+      "aerobicTrainingEffectMessage": "IMPROVING_AEROBIC_BASE_8",
+      "anaerobicTrainingEffectMessage": "NO_ANAEROBIC_BENEFIT_0",
+      "splitSummaries": [
+        {
+          "noOfSplits": 1,
+          "totalAscent": 0.0,
+          "duration": 1.0,
+          "splitType": "RWD_WALK",
+          "maxElevationGain": 0.0,
+          "averageElevationGain": 0.0,
+          "maxDistance": 2,
+          "maxDistanceWithPrecision": 2.619999885559082,
+          "distance": 2.619999885559082,
+          "averageSpeed": 2.619999885559082,
+          "maxSpeed": 1.875,
+          "elevationLoss": 0.0,
+          "avgStepFrequency": 162.0
+        },
+        {
+          "noOfSplits": 1,
+          "totalAscent": 84.0,
+          "duration": 2852.51904296875,
+          "splitType": "INTERVAL_ACTIVE",
+          "maxElevationGain": 84.0,
+          "averageElevationGain": 84.0,
+          "maxDistance": 7748,
+          "maxDistanceWithPrecision": 7748.52978515625,
+          "distance": 7748.52978515625,
+          "averageSpeed": 2.7160000801086426,
+          "maxSpeed": 4.749000072479248,
+          "elevationLoss": 62.17000000178814,
+          "avgStepFrequency": 159.59375,
+          "avgStepLength": 1.0230000000000001,
+          "verticalRatio": 9.380000114440918,
+          "verticalOscillation": 9.580000305175782,
+          "avgGroundContactTime": 283.0
+        },
+        {
+          "noOfSplits": 2,
+          "totalAscent": 84.0,
+          "duration": 2851.4189453125,
+          "splitType": "RWD_RUN",
+          "maxElevationGain": 72.34999999403954,
+          "averageElevationGain": 42.28000000119209,
+          "maxDistance": 7453,
+          "maxDistanceWithPrecision": 7453.64013671875,
+          "distance": 7745.91015625,
+          "averageSpeed": 2.7170000076293945,
+          "maxSpeed": 4.749000072479248,
+          "elevationLoss": 62.17000000178814,
+          "avgStepFrequency": 159.59375,
+          "avgStepLength": 1.0230000000000001,
+          "verticalRatio": 9.380000114440918,
+          "verticalOscillation": 9.580000305175782,
+          "avgGroundContactTime": 283.0
+        }
+      ],
+      "hasSplits": true,
+      "hasIntensityIntervals": false,
+      "isManualActivity": false,
+      "moderateIntensityMinutes": 2,
+      "vigorousIntensityMinutes": 44,
+      "avgGradeAdjustedSpeed": 2.756999969482422,
+      "differenceBodyBattery": -9,
+      "hasHeatMap": false,
+      "fastestSplit_1000": 341.322998046875,
+      "fastestSplit_1609": 552.155029296875,
+      "fastestSplit_5000": 1782.0450439453125,
+      "hrTimeInZone_1": 63.0,
+      "hrTimeInZone_2": 1736.8,
+      "hrTimeInZone_3": 934.803,
+      "hrTimeInZone_4": 42.485,
+      "hrTimeInZone_5": 0.0,
+      "powerTimeInZone_1": 1380.777,
+      "powerTimeInZone_2": 953.955,
+      "powerTimeInZone_3": 238.918,
+      "powerTimeInZone_4": 167.438,
+      "powerTimeInZone_5": 47.997,
+      "endTimeGMT": "2026-12-01 06:41:22",
+      "qualifyingDive": false,
+      "activityUUID": "6d0f7e9c-f36d-4af2-8f66-49e51c99e224",
+      "purposeful": false,
+      "manualActivity": false,
+      "autoCalcCalories": false,
+      "favorite": false,
+      "elevationCorrected": false,
+      "atpActivity": false,
+      "parent": false,
+      "decoDive": false,
+      "pr": false
+    },
     {
       "activityId": 25240962150,
       "activityName": "Sydney - W11 Mon Intervals - 800m Repeats",
@@ -299,15 +525,15 @@
       "endTimeGMT": "2026-11-30 01:07:17",
       "qualifyingDive": false,
       "activityUUID": "e91157f1-2034-4aae-b85c-6307a4b5f0a9",
-      "pr": false,
-      "favorite": false,
       "purposeful": false,
-      "parent": false,
-      "decoDive": false,
       "manualActivity": false,
       "autoCalcCalories": false,
+      "favorite": false,
       "elevationCorrected": false,
-      "atpActivity": false
+      "atpActivity": false,
+      "parent": false,
+      "decoDive": false,
+      "pr": false
     },
     {
       "activityId": 25219862591,
@@ -544,15 +770,15 @@
       "endTimeGMT": "2026-11-27 22:44:59",
       "qualifyingDive": false,
       "activityUUID": "750f2742-0513-478d-ae28-8e9bb7c42172",
-      "pr": false,
-      "favorite": false,
       "purposeful": false,
-      "parent": false,
-      "decoDive": false,
       "manualActivity": false,
       "autoCalcCalories": false,
+      "favorite": false,
       "elevationCorrected": false,
-      "atpActivity": false
+      "atpActivity": false,
+      "parent": false,
+      "decoDive": false,
+      "pr": false
     },
     {
       "activityId": 25211389961,
@@ -751,15 +977,15 @@
       "endTimeGMT": "2026-11-27 00:47:13",
       "qualifyingDive": false,
       "activityUUID": "90a56cae-70ce-44b3-ba22-46f4e447da5d",
-      "pr": false,
-      "favorite": false,
       "purposeful": false,
-      "parent": false,
-      "decoDive": false,
       "manualActivity": false,
       "autoCalcCalories": false,
+      "favorite": false,
       "elevationCorrected": false,
-      "atpActivity": false
+      "atpActivity": false,
+      "parent": false,
+      "decoDive": false,
+      "pr": false
     },
     {
       "activityId": 25209959129,
@@ -988,15 +1214,15 @@
       "endTimeGMT": "2026-11-26 20:02:35",
       "qualifyingDive": false,
       "activityUUID": "33c610a3-ea09-4ff9-9252-6d5959c3afee",
-      "pr": false,
-      "favorite": false,
       "purposeful": false,
-      "parent": false,
-      "decoDive": false,
       "manualActivity": false,
       "autoCalcCalories": false,
+      "favorite": false,
       "elevationCorrected": false,
-      "atpActivity": false
+      "atpActivity": false,
+      "parent": false,
+      "decoDive": false,
+      "pr": false
     },
     {
       "activityId": 25200960566,
@@ -1267,15 +1493,15 @@
       "endTimeGMT": "2026-11-26 00:26:02",
       "qualifyingDive": false,
       "activityUUID": "e745ecda-a428-46d3-adeb-9ec625f34e0b",
-      "pr": false,
-      "favorite": false,
       "purposeful": false,
-      "parent": false,
-      "decoDive": false,
       "manualActivity": false,
       "autoCalcCalories": false,
+      "favorite": false,
       "elevationCorrected": false,
-      "atpActivity": false
+      "atpActivity": false,
+      "parent": false,
+      "decoDive": false,
+      "pr": false
     },
     {
       "activityId": 25192636979,
@@ -1478,15 +1704,15 @@
       "endTimeGMT": "2026-11-25 09:02:38",
       "qualifyingDive": false,
       "activityUUID": "693edf0c-7332-4d0d-9fc0-fcbf27fef1d6",
-      "pr": false,
-      "favorite": false,
       "purposeful": false,
-      "parent": false,
-      "decoDive": false,
       "manualActivity": false,
       "autoCalcCalories": false,
+      "favorite": false,
       "elevationCorrected": false,
-      "atpActivity": false
+      "atpActivity": false,
+      "parent": false,
+      "decoDive": false,
+      "pr": false
     },
     {
       "activityId": 25179030960,
@@ -1689,15 +1915,15 @@
       "endTimeGMT": "2026-11-24 00:45:58",
       "qualifyingDive": false,
       "activityUUID": "64d79617-ed92-4e6b-a8ea-1582ccf935b8",
-      "pr": false,
-      "favorite": false,
       "purposeful": false,
-      "parent": false,
-      "decoDive": false,
       "manualActivity": false,
       "autoCalcCalories": false,
+      "favorite": false,
       "elevationCorrected": false,
-      "atpActivity": false
+      "atpActivity": false,
+      "parent": false,
+      "decoDive": false,
+      "pr": false
     },
     {
       "activityId": 25168294318,
@@ -1930,15 +2156,15 @@
       "endTimeGMT": "2026-11-23 01:12:21",
       "qualifyingDive": false,
       "activityUUID": "5128197c-1201-4a58-b4cd-6b7b3246fd86",
-      "pr": false,
-      "favorite": false,
       "purposeful": false,
-      "parent": false,
-      "decoDive": false,
       "manualActivity": false,
       "autoCalcCalories": false,
+      "favorite": false,
       "elevationCorrected": false,
-      "atpActivity": false
+      "atpActivity": false,
+      "parent": false,
+      "decoDive": false,
+      "pr": false
     },
     {
       "activityId": 25156198616,
@@ -2081,15 +2307,15 @@
       "endTimeGMT": "2026-11-21 20:35:26",
       "qualifyingDive": false,
       "activityUUID": "529c3cf1-2590-444d-8906-9be1fa9b15af",
-      "pr": false,
-      "favorite": false,
       "purposeful": false,
-      "parent": false,
-      "decoDive": false,
       "manualActivity": false,
       "autoCalcCalories": false,
+      "favorite": false,
       "elevationCorrected": false,
-      "atpActivity": false
+      "atpActivity": false,
+      "parent": false,
+      "decoDive": false,
+      "pr": false
     },
     {
       "activityId": 25149074077,
@@ -2327,15 +2553,15 @@
       "endTimeGMT": "2026-11-21 09:29:56",
       "qualifyingDive": false,
       "activityUUID": "78d60046-8ea6-4512-9e4e-79a9e0a4e615",
-      "pr": false,
-      "favorite": false,
       "purposeful": false,
-      "parent": false,
-      "decoDive": false,
       "manualActivity": false,
       "autoCalcCalories": false,
+      "favorite": false,
       "elevationCorrected": false,
-      "atpActivity": false
+      "atpActivity": false,
+      "parent": false,
+      "decoDive": false,
+      "pr": false
     },
     {
       "activityId": 25126538232,
@@ -2628,15 +2854,15 @@
       "endTimeGMT": "2026-11-19 02:28:14",
       "qualifyingDive": false,
       "activityUUID": "af6bea25-dc9f-4596-92e4-6900c7f02cbf",
-      "pr": false,
-      "favorite": false,
       "purposeful": false,
-      "parent": false,
-      "decoDive": false,
       "manualActivity": false,
       "autoCalcCalories": false,
+      "favorite": false,
       "elevationCorrected": false,
-      "atpActivity": false
+      "atpActivity": false,
+      "parent": false,
+      "decoDive": false,
+      "pr": false
     },
     {
       "activityId": 25117021266,
@@ -2839,15 +3065,15 @@
       "endTimeGMT": "2026-11-18 08:25:26",
       "qualifyingDive": false,
       "activityUUID": "a56cd442-442c-4d2d-a998-3d8b05325aed",
-      "pr": false,
-      "favorite": false,
       "purposeful": false,
-      "parent": false,
-      "decoDive": false,
       "manualActivity": false,
       "autoCalcCalories": false,
+      "favorite": false,
       "elevationCorrected": false,
-      "atpActivity": false
+      "atpActivity": false,
+      "parent": false,
+      "decoDive": false,
+      "pr": false
     },
     {
       "activityId": 25092639869,
@@ -3047,15 +3273,15 @@
       "endTimeGMT": "2026-11-16 00:53:17",
       "qualifyingDive": false,
       "activityUUID": "fd48058d-3900-4ff4-b1ce-e4abfc6bcdf8",
-      "pr": false,
-      "favorite": false,
       "purposeful": false,
-      "parent": false,
-      "decoDive": false,
       "manualActivity": false,
       "autoCalcCalories": false,
+      "favorite": false,
       "elevationCorrected": false,
-      "atpActivity": false
+      "atpActivity": false,
+      "parent": false,
+      "decoDive": false,
+      "pr": false
     },
     {
       "activityId": 25082681501,
@@ -3291,15 +3517,15 @@
       "endTimeGMT": "2026-11-15 06:08:07",
       "qualifyingDive": false,
       "activityUUID": "73a8adbb-6ca8-4417-acb1-7313fb210168",
-      "pr": false,
-      "favorite": false,
       "purposeful": false,
-      "parent": false,
-      "decoDive": false,
       "manualActivity": false,
       "autoCalcCalories": false,
+      "favorite": false,
       "elevationCorrected": false,
-      "atpActivity": false
+      "atpActivity": false,
+      "parent": false,
+      "decoDive": false,
+      "pr": false
     },
     {
       "activityId": 25069846308,
@@ -3535,15 +3761,15 @@
       "endTimeGMT": "2026-11-13 22:33:24",
       "qualifyingDive": false,
       "activityUUID": "1fd5f623-db8c-4dd5-a2ec-13511004b5b2",
-      "pr": false,
-      "favorite": false,
       "purposeful": false,
-      "parent": false,
-      "decoDive": false,
       "manualActivity": false,
       "autoCalcCalories": false,
+      "favorite": false,
       "elevationCorrected": false,
-      "atpActivity": false
+      "atpActivity": false,
+      "parent": false,
+      "decoDive": false,
+      "pr": false
     },
     {
       "activityId": 25060913113,
@@ -3780,15 +4006,15 @@
       "endTimeGMT": "2026-11-13 02:18:05",
       "qualifyingDive": false,
       "activityUUID": "0a4c14dc-e47e-4799-b755-f7ada9ad2d29",
-      "pr": false,
-      "favorite": false,
       "purposeful": false,
-      "parent": false,
-      "decoDive": false,
       "manualActivity": false,
       "autoCalcCalories": false,
+      "favorite": false,
       "elevationCorrected": false,
-      "atpActivity": false
+      "atpActivity": false,
+      "parent": false,
+      "decoDive": false,
+      "pr": false
     },
     {
       "activityId": 25039028469,
@@ -4082,15 +4308,15 @@
       "endTimeGMT": "2026-11-11 06:12:54",
       "qualifyingDive": false,
       "activityUUID": "320dd0c9-6ea0-473b-a839-1dddd335266f",
-      "pr": false,
-      "favorite": false,
       "purposeful": false,
-      "parent": false,
-      "decoDive": false,
       "manualActivity": false,
       "autoCalcCalories": false,
+      "favorite": false,
       "elevationCorrected": false,
-      "atpActivity": false
+      "atpActivity": false,
+      "parent": false,
+      "decoDive": false,
+      "pr": false
     },
     {
       "activityId": 25016649429,
@@ -4322,15 +4548,15 @@
       "endTimeGMT": "2026-11-09 08:13:53",
       "qualifyingDive": false,
       "activityUUID": "bb436132-4771-4b73-9ab9-a54750c39b96",
-      "pr": false,
-      "favorite": false,
       "purposeful": false,
-      "parent": false,
-      "decoDive": false,
       "manualActivity": false,
       "autoCalcCalories": false,
+      "favorite": false,
       "elevationCorrected": false,
-      "atpActivity": false
+      "atpActivity": false,
+      "parent": false,
+      "decoDive": false,
+      "pr": false
     },
     {
       "activityId": 25014930601,
@@ -4533,15 +4759,15 @@
       "endTimeGMT": "2026-11-09 00:52:46",
       "qualifyingDive": false,
       "activityUUID": "8c758df1-0573-4902-95f9-31ce9851a434",
-      "pr": false,
-      "favorite": false,
       "purposeful": false,
-      "parent": false,
-      "decoDive": false,
       "manualActivity": false,
       "autoCalcCalories": false,
+      "favorite": false,
       "elevationCorrected": false,
-      "atpActivity": false
+      "atpActivity": false,
+      "parent": false,
+      "decoDive": false,
+      "pr": false
     },
     {
       "activityId": 24991660594,
@@ -4553,8 +4779,8 @@
         "typeKey": "running",
         "parentTypeId": 17,
         "isHidden": false,
-        "restricted": false,
-        "trimmable": true
+        "trimmable": true,
+        "restricted": false
       },
       "eventType": {
         "typeId": 9,
@@ -4778,15 +5004,15 @@
       "endTimeGMT": "2026-11-06 23:28:22",
       "qualifyingDive": false,
       "activityUUID": "f54a988a-0730-467a-b51f-511af84e2950",
-      "pr": false,
       "favorite": false,
       "purposeful": false,
-      "parent": false,
-      "decoDive": false,
       "manualActivity": false,
       "autoCalcCalories": false,
       "elevationCorrected": false,
-      "atpActivity": false
+      "atpActivity": false,
+      "pr": false,
+      "parent": false,
+      "decoDive": false
     },
     {
       "activityId": 24970715232,
@@ -4798,8 +5024,8 @@
         "typeKey": "running",
         "parentTypeId": 17,
         "isHidden": false,
-        "restricted": false,
-        "trimmable": true
+        "trimmable": true,
+        "restricted": false
       },
       "eventType": {
         "typeId": 9,
@@ -5021,13 +5247,13 @@
       "activityUUID": "68bcf4ac-a367-4aab-81c2-6a77270ae56d",
       "favorite": false,
       "purposeful": false,
-      "pr": false,
-      "parent": false,
-      "decoDive": false,
       "manualActivity": false,
       "autoCalcCalories": false,
       "elevationCorrected": false,
-      "atpActivity": false
+      "atpActivity": false,
+      "pr": false,
+      "parent": false,
+      "decoDive": false
     },
     {
       "activityId": 24959841694,
@@ -5039,8 +5265,8 @@
         "typeKey": "running",
         "parentTypeId": 17,
         "isHidden": false,
-        "restricted": false,
-        "trimmable": true
+        "trimmable": true,
+        "restricted": false
       },
       "eventType": {
         "typeId": 9,
@@ -5266,13 +5492,13 @@
       "activityUUID": "5a598855-1dea-441e-8043-f43bd160a2a8",
       "favorite": false,
       "purposeful": false,
-      "pr": false,
-      "parent": false,
-      "decoDive": false,
       "manualActivity": false,
       "autoCalcCalories": false,
       "elevationCorrected": false,
-      "atpActivity": false
+      "atpActivity": false,
+      "pr": false,
+      "parent": false,
+      "decoDive": false
     },
     {
       "activityId": 24934642108,
@@ -5284,8 +5510,8 @@
         "typeKey": "running",
         "parentTypeId": 17,
         "isHidden": false,
-        "restricted": false,
-        "trimmable": true
+        "trimmable": true,
+        "restricted": false
       },
       "eventType": {
         "typeId": 9,
@@ -5552,13 +5778,13 @@
       "activityUUID": "73f75bef-2eb4-4233-b442-c812c836ee1c",
       "favorite": false,
       "purposeful": false,
-      "pr": false,
-      "parent": false,
-      "decoDive": false,
       "manualActivity": false,
       "autoCalcCalories": false,
       "elevationCorrected": false,
-      "atpActivity": false
+      "atpActivity": false,
+      "pr": false,
+      "parent": false,
+      "decoDive": false
     },
     {
       "activityId": 24910757939,
@@ -5570,8 +5796,8 @@
         "typeKey": "running",
         "parentTypeId": 17,
         "isHidden": false,
-        "restricted": false,
-        "trimmable": true
+        "trimmable": true,
+        "restricted": false
       },
       "eventType": {
         "typeId": 9,
@@ -5802,13 +6028,13 @@
       "activityUUID": "173a70bf-bfb4-4ac9-ad63-fc5a7846f64e",
       "favorite": false,
       "purposeful": false,
-      "pr": false,
-      "parent": false,
-      "decoDive": false,
       "manualActivity": false,
       "autoCalcCalories": false,
       "elevationCorrected": false,
-      "atpActivity": false
+      "atpActivity": false,
+      "pr": false,
+      "parent": false,
+      "decoDive": false
     },
     {
       "activityId": 24888538471,
@@ -5820,8 +6046,8 @@
         "typeKey": "running",
         "parentTypeId": 17,
         "isHidden": false,
-        "restricted": false,
-        "trimmable": true
+        "trimmable": true,
+        "restricted": false
       },
       "eventType": {
         "typeId": 9,
@@ -6013,13 +6239,13 @@
       "activityUUID": "4e81b7d4-a6fc-4c2a-a858-9f1936753632",
       "favorite": false,
       "purposeful": false,
-      "pr": false,
-      "parent": false,
-      "decoDive": false,
       "manualActivity": false,
       "autoCalcCalories": false,
       "elevationCorrected": false,
-      "atpActivity": false
+      "atpActivity": false,
+      "pr": false,
+      "parent": false,
+      "decoDive": false
     },
     {
       "activityId": 24877859627,
@@ -6031,8 +6257,8 @@
         "typeKey": "running",
         "parentTypeId": 17,
         "isHidden": false,
-        "restricted": false,
-        "trimmable": true
+        "trimmable": true,
+        "restricted": false
       },
       "eventType": {
         "typeId": 9,
@@ -6313,13 +6539,13 @@
       "activityUUID": "400f9202-29c7-4aa6-b101-259406b73c64",
       "favorite": false,
       "purposeful": false,
-      "pr": false,
-      "parent": false,
-      "decoDive": false,
       "manualActivity": false,
       "autoCalcCalories": false,
       "elevationCorrected": false,
-      "atpActivity": false
+      "atpActivity": false,
+      "pr": false,
+      "parent": false,
+      "decoDive": false
     },
     {
       "activityId": 24864149037,
@@ -6331,8 +6557,8 @@
         "typeKey": "cycling",
         "parentTypeId": 17,
         "isHidden": false,
-        "restricted": false,
-        "trimmable": true
+        "trimmable": true,
+        "restricted": false
       },
       "eventType": {
         "typeId": 9,
@@ -6463,13 +6689,13 @@
       "activityUUID": "89f7ba48-7e5a-4b4b-a204-c78fa0867bae",
       "favorite": false,
       "purposeful": false,
-      "pr": false,
-      "parent": false,
-      "decoDive": false,
       "manualActivity": false,
       "autoCalcCalories": false,
       "elevationCorrected": false,
-      "atpActivity": false
+      "atpActivity": false,
+      "pr": false,
+      "parent": false,
+      "decoDive": false
     },
     {
       "activityId": 24852381117,
@@ -6481,8 +6707,8 @@
         "typeKey": "running",
         "parentTypeId": 17,
         "isHidden": false,
-        "restricted": false,
-        "trimmable": true
+        "trimmable": true,
+        "restricted": false
       },
       "eventType": {
         "typeId": 9,
@@ -6689,13 +6915,13 @@
       "activityUUID": "7c050554-0651-4574-9281-ef90b0f9c2bd",
       "favorite": false,
       "purposeful": false,
-      "pr": false,
-      "parent": false,
-      "decoDive": false,
       "manualActivity": false,
       "autoCalcCalories": false,
       "elevationCorrected": false,
-      "atpActivity": false
+      "atpActivity": false,
+      "pr": false,
+      "parent": false,
+      "decoDive": false
     },
     {
       "activityId": 24831001450,
@@ -6707,8 +6933,8 @@
         "typeKey": "running",
         "parentTypeId": 17,
         "isHidden": false,
-        "restricted": false,
-        "trimmable": true
+        "trimmable": true,
+        "restricted": false
       },
       "eventType": {
         "typeId": 9,
@@ -6934,13 +7160,13 @@
       "activityUUID": "88e0dc52-37d0-4789-ba0d-b0b60ebf3a1f",
       "favorite": false,
       "purposeful": false,
-      "pr": false,
-      "parent": false,
-      "decoDive": false,
       "manualActivity": false,
       "autoCalcCalories": false,
       "elevationCorrected": false,
-      "atpActivity": false
+      "atpActivity": false,
+      "pr": false,
+      "parent": false,
+      "decoDive": false
     },
     {
       "activityId": 24809547430,
@@ -6952,8 +7178,8 @@
         "typeKey": "running",
         "parentTypeId": 17,
         "isHidden": false,
-        "restricted": false,
-        "trimmable": true
+        "trimmable": true,
+        "restricted": false
       },
       "eventType": {
         "typeId": 9,
@@ -7145,13 +7371,13 @@
       "activityUUID": "31d5682c-e379-4a02-8500-8d3aed640419",
       "favorite": false,
       "purposeful": false,
-      "pr": false,
-      "parent": false,
-      "decoDive": false,
       "manualActivity": false,
       "autoCalcCalories": false,
       "elevationCorrected": false,
-      "atpActivity": false
+      "atpActivity": false,
+      "pr": false,
+      "parent": false,
+      "decoDive": false
     },
     {
       "activityId": 24799243325,
@@ -7163,8 +7389,8 @@
         "typeKey": "running",
         "parentTypeId": 17,
         "isHidden": false,
-        "restricted": false,
-        "trimmable": true
+        "trimmable": true,
+        "restricted": false
       },
       "eventType": {
         "typeId": 9,
@@ -7388,13 +7614,13 @@
       "activityUUID": "7b2f5b9b-b25d-4267-8b00-99446e165b3c",
       "favorite": false,
       "purposeful": false,
-      "pr": false,
-      "parent": false,
-      "decoDive": false,
       "manualActivity": false,
       "autoCalcCalories": false,
       "elevationCorrected": false,
-      "atpActivity": false
+      "atpActivity": false,
+      "pr": false,
+      "parent": false,
+      "decoDive": false
     }
   ],
   "daily_summaries": [
@@ -13560,19 +13786,19 @@
     },
     {
       "userProfileId": 48013387,
-      "totalKilocalories": 529.0,
-      "activeKilocalories": 7.0,
-      "bmrKilocalories": 522.0,
-      "wellnessKilocalories": 529.0,
+      "totalKilocalories": 1984.0,
+      "activeKilocalories": 628.0,
+      "bmrKilocalories": 1356.0,
+      "wellnessKilocalories": 1984.0,
       "burnedKilocalories": null,
       "consumedKilocalories": null,
       "remainingKilocalories": null,
-      "totalSteps": 147,
+      "totalSteps": 13097,
       "netCalorieGoal": null,
-      "totalDistanceMeters": 116,
-      "wellnessDistanceMeters": 116,
-      "wellnessActiveKilocalories": 7.0,
-      "netRemainingKilocalories": 7.0,
+      "totalDistanceMeters": 12147,
+      "wellnessDistanceMeters": 12147,
+      "wellnessActiveKilocalories": 628.0,
+      "netRemainingKilocalories": 628.0,
       "userDailySummaryId": 48013387,
       "calendarDate": "2026-12-01",
       "rule": {
@@ -13583,59 +13809,59 @@
       "dailyStepGoal": 16270,
       "wellnessStartTimeGmt": "2026-11-30T13:00:00.0",
       "wellnessStartTimeLocal": "2026-12-01T00:00:00.0",
-      "wellnessEndTimeGmt": "2026-11-30T19:49:00.0",
-      "wellnessEndTimeLocal": "2026-12-01T06:49:00.0",
-      "durationInMilliseconds": 24540000,
+      "wellnessEndTimeGmt": "2026-12-01T06:43:00.0",
+      "wellnessEndTimeLocal": "2026-12-01T17:43:00.0",
+      "durationInMilliseconds": 63780000,
       "wellnessDescription": null,
-      "highlyActiveSeconds": 180,
-      "activeSeconds": 120,
-      "sedentarySeconds": 4745,
+      "highlyActiveSeconds": 5130,
+      "activeSeconds": 2743,
+      "sedentarySeconds": 36412,
       "sleepingSeconds": 19495,
       "includesWellnessData": true,
-      "includesActivityData": false,
+      "includesActivityData": true,
       "includesCalorieConsumedData": false,
       "privacyProtected": false,
-      "moderateIntensityMinutes": 0,
-      "vigorousIntensityMinutes": 0,
-      "floorsAscendedInMeters": 0.0,
-      "floorsDescendedInMeters": 2.44,
-      "floorsAscended": 0.0,
-      "floorsDescended": 0.80052,
+      "moderateIntensityMinutes": 3,
+      "vigorousIntensityMinutes": 46,
+      "floorsAscendedInMeters": 117.603,
+      "floorsDescendedInMeters": 102.584,
+      "floorsAscended": 38.58366,
+      "floorsDescended": 33.65617,
       "intensityMinutesGoal": 150,
       "userFloorsAscendedGoal": 10,
       "minHeartRate": 55,
-      "maxHeartRate": 89,
+      "maxHeartRate": 154,
       "restingHeartRate": 57,
       "lastSevenDaysAvgRestingHeartRate": 57,
       "source": "GARMIN",
-      "averageStressLevel": 17,
-      "maxStressLevel": 66,
-      "stressDuration": 2460,
-      "restStressDuration": 21000,
-      "activityStressDuration": 360,
-      "uncategorizedStressDuration": 480,
-      "totalStressDuration": 24300,
-      "lowStressDuration": 2400,
-      "mediumStressDuration": 60,
-      "highStressDuration": null,
-      "stressPercentage": 10.12,
-      "restStressPercentage": 86.42,
-      "activityStressPercentage": 1.48,
-      "uncategorizedStressPercentage": 1.98,
-      "lowStressPercentage": 9.88,
-      "mediumStressPercentage": 0.25,
-      "highStressPercentage": 0.0,
-      "stressQualifier": "UNKNOWN",
-      "measurableAwakeDuration": 5040,
+      "averageStressLevel": 22,
+      "maxStressLevel": 87,
+      "stressDuration": 11880,
+      "restStressDuration": 39660,
+      "activityStressDuration": 6360,
+      "uncategorizedStressDuration": 5580,
+      "totalStressDuration": 63480,
+      "lowStressDuration": 9420,
+      "mediumStressDuration": 2280,
+      "highStressDuration": 180,
+      "stressPercentage": 18.71,
+      "restStressPercentage": 62.48,
+      "activityStressPercentage": 10.02,
+      "uncategorizedStressPercentage": 8.79,
+      "lowStressPercentage": 14.84,
+      "mediumStressPercentage": 3.59,
+      "highStressPercentage": 0.28,
+      "stressQualifier": "CALM",
+      "measurableAwakeDuration": 39120,
       "measurableAsleepDuration": 18780,
-      "lastSyncTimestampGMT": "2026-11-30T19:49:41.832",
+      "lastSyncTimestampGMT": "2026-12-01T06:43:57.604",
       "minAvgHeartRate": 56,
-      "maxAvgHeartRate": 89,
-      "bodyBatteryChargedValue": 50,
-      "bodyBatteryDrainedValue": 1,
+      "maxAvgHeartRate": 151,
+      "bodyBatteryChargedValue": 54,
+      "bodyBatteryDrainedValue": 42,
       "bodyBatteryHighestValue": 71,
       "bodyBatteryLowestValue": 22,
-      "bodyBatteryMostRecentValue": 71,
+      "bodyBatteryMostRecentValue": 34,
       "bodyBatteryDuringSleep": 57,
       "bodyBatteryAtWakeTime": 71,
       "bodyBatteryVersion": 3.0,
@@ -13645,13 +13871,13 @@
       "latestSpo2": 100,
       "latestSpo2ReadingTimeGmt": "2026-11-30T18:24:00.0",
       "latestSpo2ReadingTimeLocal": "2026-12-01T05:24:00.0",
-      "averageMonitoringEnvironmentAltitude": 37.0,
-      "restingCaloriesFromActivity": null,
+      "averageMonitoringEnvironmentAltitude": 45.0,
+      "restingCaloriesFromActivity": 61.0,
       "bodyBatteryDynamicFeedbackEvent": {
-        "eventTimestampGmt": "2026-11-30T19:28:01",
+        "eventTimestampGmt": "2026-12-01T06:42:28",
         "bodyBatteryLevel": "MODERATE",
-        "feedbackShortType": null,
-        "feedbackLongType": "EARLY_MORNING_HIGH_MODERATE_NO_GOOD_FACTOR"
+        "feedbackShortType": "DAY_RECOVERING_AND_INTENSIVE_EXERCISE",
+        "feedbackLongType": "DAY_RECOVERING_AND_INTENSIVE_EXERCISE"
       },
       "endOfDayBodyBatteryDynamicFeedbackEvent": {
         "eventTimestampGmt": "2026-11-30T14:07:46",
@@ -13673,13 +13899,41 @@
           "activityType": null,
           "activityId": null,
           "eventUpdateTimeGmt": "2026-11-30T18:24:55"
+        },
+        {
+          "eventType": "RECOVERY",
+          "eventStartTimeGmt": "2026-11-30T23:52:46",
+          "timezoneOffset": 39600000,
+          "durationInMilliseconds": 2940000,
+          "bodyBatteryImpact": 2,
+          "feedbackType": "RECOVERY_BODY_BATTERY_INCREASE",
+          "shortFeedback": "BODY_BATTERY_RECHARGE",
+          "deviceId": 3403878522,
+          "activityName": null,
+          "activityType": null,
+          "activityId": null,
+          "eventUpdateTimeGmt": "2026-12-01T00:44:10"
+        },
+        {
+          "eventType": "ACTIVITY",
+          "eventStartTimeGmt": "2026-12-01T05:53:50",
+          "timezoneOffset": 39600000,
+          "durationInMilliseconds": 2820000,
+          "bodyBatteryImpact": -9,
+          "feedbackType": "EXERCISE_TRAINING_EFFECT_3",
+          "shortFeedback": "IMPROVING_AEROBIC_BASE",
+          "deviceId": 3403878522,
+          "activityName": "Sydney - W11 Tue Easy Run #2 - 7.5km Easy",
+          "activityType": "running",
+          "activityId": 25252830021,
+          "eventUpdateTimeGmt": "2026-12-01T06:41:39"
         }
       ],
-      "avgWakingRespirationValue": 17.0,
-      "highestRespirationValue": 22.0,
-      "lowestRespirationValue": 9.0,
-      "latestRespirationValue": 13.0,
-      "latestRespirationTimeGMT": "2026-11-30T19:45:00.0",
+      "avgWakingRespirationValue": 16.0,
+      "highestRespirationValue": 42.0,
+      "lowestRespirationValue": 8.0,
+      "latestRespirationValue": 39.0,
+      "latestRespirationTimeGMT": "2026-12-01T06:43:00.0",
       "respirationAlgorithmVersion": 200
     }
   ],
@@ -13792,7 +14046,7 @@
         "userProfilePk": 48013387,
         "calendarDate": "2026-12-02",
         "deviceId": 3403878522,
-        "timestampGmt": "2026-11-30T18:24:55",
+        "timestampGmt": "2026-12-01T06:41:39",
         "baseline": 470,
         "actual": 470,
         "feedback": "NO_CHANGE_NO_ADJUSTMENTS",
@@ -23925,10 +24179,10 @@
     "userProfilePK": 48013387,
     "calendarDate": "2026-12-01",
     "startTimestampGMT": "2026-11-30T13:00:00.0",
-    "endTimestampGMT": "2026-11-30T19:49:00.0",
+    "endTimestampGMT": "2026-12-01T06:43:00.0",
     "startTimestampLocal": "2026-12-01T00:00:00.0",
     "endTimestampLocal": "2026-12-02T00:00:00.0",
-    "maxHeartRate": 89,
+    "maxHeartRate": 151,
     "minHeartRate": 56,
     "restingHeartRate": 57,
     "lastSevenDaysAvgRestingHeartRate": 57,
@@ -24761,11 +25015,1350 @@
       ],
       [
         1796068080000,
+        88
+      ],
+      [
+        1796068200000,
+        86
+      ],
+      [
+        1796068320000,
+        86
+      ],
+      [
+        1796068440000,
+        86
+      ],
+      [
+        1796068560000,
+        76
+      ],
+      [
+        1796068680000,
+        75
+      ],
+      [
+        1796068800000,
+        81
+      ],
+      [
+        1796068920000,
+        81
+      ],
+      [
+        1796069040000,
+        84
+      ],
+      [
+        1796069160000,
+        86
+      ],
+      [
+        1796069280000,
+        80
+      ],
+      [
+        1796069400000,
+        81
+      ],
+      [
+        1796069520000,
+        82
+      ],
+      [
+        1796069640000,
+        81
+      ],
+      [
+        1796069760000,
+        96
+      ],
+      [
+        1796069880000,
+        98
+      ],
+      [
+        1796070000000,
+        84
+      ],
+      [
+        1796070120000,
+        88
+      ],
+      [
+        1796070240000,
+        85
+      ],
+      [
+        1796070360000,
         89
+      ],
+      [
+        1796070480000,
+        85
+      ],
+      [
+        1796070600000,
+        86
+      ],
+      [
+        1796070720000,
+        83
+      ],
+      [
+        1796070840000,
+        97
+      ],
+      [
+        1796070960000,
+        94
+      ],
+      [
+        1796071080000,
+        76
+      ],
+      [
+        1796071200000,
+        70
+      ],
+      [
+        1796071320000,
+        72
+      ],
+      [
+        1796071440000,
+        71
+      ],
+      [
+        1796071560000,
+        75
+      ],
+      [
+        1796071680000,
+        73
+      ],
+      [
+        1796071800000,
+        75
+      ],
+      [
+        1796071920000,
+        72
+      ],
+      [
+        1796072040000,
+        76
+      ],
+      [
+        1796072160000,
+        70
+      ],
+      [
+        1796072280000,
+        69
+      ],
+      [
+        1796072400000,
+        71
+      ],
+      [
+        1796072520000,
+        69
+      ],
+      [
+        1796072640000,
+        75
+      ],
+      [
+        1796072760000,
+        66
+      ],
+      [
+        1796072880000,
+        83
+      ],
+      [
+        1796073000000,
+        92
+      ],
+      [
+        1796073120000,
+        96
+      ],
+      [
+        1796073240000,
+        90
+      ],
+      [
+        1796073360000,
+        89
+      ],
+      [
+        1796073480000,
+        88
+      ],
+      [
+        1796073600000,
+        73
+      ],
+      [
+        1796073720000,
+        70
+      ],
+      [
+        1796073840000,
+        65
+      ],
+      [
+        1796073960000,
+        80
+      ],
+      [
+        1796074080000,
+        84
+      ],
+      [
+        1796074200000,
+        77
+      ],
+      [
+        1796074320000,
+        67
+      ],
+      [
+        1796074440000,
+        79
+      ],
+      [
+        1796074560000,
+        71
+      ],
+      [
+        1796074680000,
+        78
+      ],
+      [
+        1796074800000,
+        71
+      ],
+      [
+        1796074920000,
+        72
+      ],
+      [
+        1796075040000,
+        73
+      ],
+      [
+        1796075160000,
+        71
+      ],
+      [
+        1796075280000,
+        68
+      ],
+      [
+        1796075400000,
+        70
+      ],
+      [
+        1796075520000,
+        68
+      ],
+      [
+        1796075640000,
+        77
+      ],
+      [
+        1796075760000,
+        72
+      ],
+      [
+        1796075880000,
+        70
+      ],
+      [
+        1796076000000,
+        70
+      ],
+      [
+        1796076120000,
+        68
+      ],
+      [
+        1796076240000,
+        67
+      ],
+      [
+        1796076360000,
+        80
+      ],
+      [
+        1796076480000,
+        63
+      ],
+      [
+        1796076600000,
+        65
+      ],
+      [
+        1796076720000,
+        66
+      ],
+      [
+        1796076840000,
+        67
+      ],
+      [
+        1796076960000,
+        68
+      ],
+      [
+        1796077080000,
+        70
+      ],
+      [
+        1796077200000,
+        67
+      ],
+      [
+        1796077320000,
+        63
+      ],
+      [
+        1796077440000,
+        67
+      ],
+      [
+        1796077560000,
+        64
+      ],
+      [
+        1796077680000,
+        66
+      ],
+      [
+        1796077800000,
+        63
+      ],
+      [
+        1796077920000,
+        63
+      ],
+      [
+        1796078040000,
+        75
+      ],
+      [
+        1796078160000,
+        79
+      ],
+      [
+        1796078280000,
+        79
+      ],
+      [
+        1796078400000,
+        80
+      ],
+      [
+        1796078520000,
+        79
+      ],
+      [
+        1796078640000,
+        74
+      ],
+      [
+        1796078760000,
+        84
+      ],
+      [
+        1796078880000,
+        71
+      ],
+      [
+        1796079000000,
+        63
+      ],
+      [
+        1796079120000,
+        67
+      ],
+      [
+        1796079240000,
+        75
+      ],
+      [
+        1796079360000,
+        88
+      ],
+      [
+        1796079480000,
+        76
+      ],
+      [
+        1796079600000,
+        69
+      ],
+      [
+        1796079720000,
+        65
+      ],
+      [
+        1796079840000,
+        73
+      ],
+      [
+        1796079960000,
+        72
+      ],
+      [
+        1796080080000,
+        69
+      ],
+      [
+        1796080200000,
+        71
+      ],
+      [
+        1796080320000,
+        74
+      ],
+      [
+        1796080440000,
+        69
+      ],
+      [
+        1796080560000,
+        85
+      ],
+      [
+        1796080680000,
+        103
+      ],
+      [
+        1796080800000,
+        98
+      ],
+      [
+        1796080920000,
+        105
+      ],
+      [
+        1796081040000,
+        108
+      ],
+      [
+        1796081160000,
+        80
+      ],
+      [
+        1796081280000,
+        70
+      ],
+      [
+        1796081400000,
+        70
+      ],
+      [
+        1796081520000,
+        72
+      ],
+      [
+        1796081640000,
+        69
+      ],
+      [
+        1796081760000,
+        74
+      ],
+      [
+        1796081880000,
+        65
+      ],
+      [
+        1796082000000,
+        66
+      ],
+      [
+        1796082120000,
+        65
+      ],
+      [
+        1796082240000,
+        65
+      ],
+      [
+        1796082360000,
+        72
+      ],
+      [
+        1796082480000,
+        71
+      ],
+      [
+        1796082600000,
+        73
+      ],
+      [
+        1796082720000,
+        64
+      ],
+      [
+        1796082840000,
+        60
+      ],
+      [
+        1796082960000,
+        61
+      ],
+      [
+        1796083080000,
+        61
+      ],
+      [
+        1796083200000,
+        65
+      ],
+      [
+        1796083320000,
+        69
+      ],
+      [
+        1796083440000,
+        67
+      ],
+      [
+        1796083560000,
+        67
+      ],
+      [
+        1796083680000,
+        71
+      ],
+      [
+        1796083800000,
+        67
+      ],
+      [
+        1796083920000,
+        65
+      ],
+      [
+        1796084040000,
+        62
+      ],
+      [
+        1796084160000,
+        60
+      ],
+      [
+        1796084280000,
+        62
+      ],
+      [
+        1796084400000,
+        65
+      ],
+      [
+        1796084520000,
+        62
+      ],
+      [
+        1796084640000,
+        63
+      ],
+      [
+        1796084760000,
+        68
+      ],
+      [
+        1796084880000,
+        64
+      ],
+      [
+        1796085000000,
+        63
+      ],
+      [
+        1796085120000,
+        64
+      ],
+      [
+        1796085240000,
+        70
+      ],
+      [
+        1796085360000,
+        64
+      ],
+      [
+        1796085480000,
+        71
+      ],
+      [
+        1796085600000,
+        66
+      ],
+      [
+        1796085720000,
+        73
+      ],
+      [
+        1796085840000,
+        80
+      ],
+      [
+        1796085960000,
+        75
+      ],
+      [
+        1796086080000,
+        67
+      ],
+      [
+        1796086200000,
+        61
+      ],
+      [
+        1796086320000,
+        61
+      ],
+      [
+        1796086440000,
+        61
+      ],
+      [
+        1796086560000,
+        59
+      ],
+      [
+        1796086680000,
+        61
+      ],
+      [
+        1796086800000,
+        66
+      ],
+      [
+        1796086920000,
+        62
+      ],
+      [
+        1796087040000,
+        60
+      ],
+      [
+        1796087160000,
+        63
+      ],
+      [
+        1796087280000,
+        60
+      ],
+      [
+        1796087400000,
+        64
+      ],
+      [
+        1796087520000,
+        63
+      ],
+      [
+        1796087640000,
+        62
+      ],
+      [
+        1796087760000,
+        63
+      ],
+      [
+        1796087880000,
+        60
+      ],
+      [
+        1796088000000,
+        65
+      ],
+      [
+        1796088120000,
+        64
+      ],
+      [
+        1796088240000,
+        64
+      ],
+      [
+        1796088360000,
+        66
+      ],
+      [
+        1796088480000,
+        70
+      ],
+      [
+        1796088600000,
+        73
+      ],
+      [
+        1796088720000,
+        69
+      ],
+      [
+        1796088840000,
+        73
+      ],
+      [
+        1796088960000,
+        74
+      ],
+      [
+        1796089080000,
+        64
+      ],
+      [
+        1796089200000,
+        64
+      ],
+      [
+        1796089320000,
+        66
+      ],
+      [
+        1796089440000,
+        89
+      ],
+      [
+        1796089560000,
+        80
+      ],
+      [
+        1796089680000,
+        85
+      ],
+      [
+        1796089800000,
+        84
+      ],
+      [
+        1796089920000,
+        70
+      ],
+      [
+        1796090040000,
+        82
+      ],
+      [
+        1796090160000,
+        75
+      ],
+      [
+        1796090280000,
+        68
+      ],
+      [
+        1796090400000,
+        79
+      ],
+      [
+        1796090520000,
+        75
+      ],
+      [
+        1796090640000,
+        77
+      ],
+      [
+        1796090760000,
+        86
+      ],
+      [
+        1796090880000,
+        86
+      ],
+      [
+        1796091000000,
+        90
+      ],
+      [
+        1796091120000,
+        83
+      ],
+      [
+        1796091240000,
+        76
+      ],
+      [
+        1796091360000,
+        78
+      ],
+      [
+        1796091480000,
+        81
+      ],
+      [
+        1796091600000,
+        81
+      ],
+      [
+        1796091720000,
+        80
+      ],
+      [
+        1796091840000,
+        83
+      ],
+      [
+        1796091960000,
+        84
+      ],
+      [
+        1796092080000,
+        80
+      ],
+      [
+        1796092200000,
+        80
+      ],
+      [
+        1796092320000,
+        79
+      ],
+      [
+        1796092440000,
+        94
+      ],
+      [
+        1796092560000,
+        88
+      ],
+      [
+        1796092680000,
+        75
+      ],
+      [
+        1796092800000,
+        79
+      ],
+      [
+        1796092920000,
+        78
+      ],
+      [
+        1796093040000,
+        76
+      ],
+      [
+        1796093160000,
+        77
+      ],
+      [
+        1796093280000,
+        76
+      ],
+      [
+        1796093400000,
+        76
+      ],
+      [
+        1796093520000,
+        77
+      ],
+      [
+        1796093640000,
+        75
+      ],
+      [
+        1796093760000,
+        73
+      ],
+      [
+        1796093880000,
+        76
+      ],
+      [
+        1796094000000,
+        83
+      ],
+      [
+        1796094120000,
+        72
+      ],
+      [
+        1796094240000,
+        69
+      ],
+      [
+        1796094360000,
+        69
+      ],
+      [
+        1796094480000,
+        69
+      ],
+      [
+        1796094600000,
+        68
+      ],
+      [
+        1796094720000,
+        69
+      ],
+      [
+        1796094840000,
+        74
+      ],
+      [
+        1796094960000,
+        74
+      ],
+      [
+        1796095080000,
+        77
+      ],
+      [
+        1796095200000,
+        75
+      ],
+      [
+        1796095320000,
+        75
+      ],
+      [
+        1796095440000,
+        68
+      ],
+      [
+        1796095560000,
+        72
+      ],
+      [
+        1796095680000,
+        71
+      ],
+      [
+        1796095800000,
+        79
+      ],
+      [
+        1796095920000,
+        74
+      ],
+      [
+        1796096040000,
+        72
+      ],
+      [
+        1796096160000,
+        73
+      ],
+      [
+        1796096280000,
+        68
+      ],
+      [
+        1796096400000,
+        68
+      ],
+      [
+        1796096520000,
+        77
+      ],
+      [
+        1796096640000,
+        72
+      ],
+      [
+        1796096760000,
+        66
+      ],
+      [
+        1796096880000,
+        68
+      ],
+      [
+        1796097000000,
+        65
+      ],
+      [
+        1796097120000,
+        67
+      ],
+      [
+        1796097240000,
+        63
+      ],
+      [
+        1796097360000,
+        65
+      ],
+      [
+        1796097480000,
+        68
+      ],
+      [
+        1796097600000,
+        68
+      ],
+      [
+        1796097720000,
+        64
+      ],
+      [
+        1796097840000,
+        73
+      ],
+      [
+        1796097960000,
+        68
+      ],
+      [
+        1796098080000,
+        66
+      ],
+      [
+        1796098200000,
+        69
+      ],
+      [
+        1796098320000,
+        65
+      ],
+      [
+        1796098440000,
+        64
+      ],
+      [
+        1796098560000,
+        65
+      ],
+      [
+        1796098680000,
+        73
+      ],
+      [
+        1796098800000,
+        70
+      ],
+      [
+        1796098920000,
+        74
+      ],
+      [
+        1796099040000,
+        71
+      ],
+      [
+        1796099160000,
+        67
+      ],
+      [
+        1796099280000,
+        65
+      ],
+      [
+        1796099400000,
+        66
+      ],
+      [
+        1796099520000,
+        69
+      ],
+      [
+        1796099640000,
+        67
+      ],
+      [
+        1796099760000,
+        69
+      ],
+      [
+        1796099880000,
+        80
+      ],
+      [
+        1796100000000,
+        69
+      ],
+      [
+        1796100120000,
+        66
+      ],
+      [
+        1796100240000,
+        66
+      ],
+      [
+        1796100360000,
+        70
+      ],
+      [
+        1796100480000,
+        73
+      ],
+      [
+        1796100600000,
+        66
+      ],
+      [
+        1796100720000,
+        66
+      ],
+      [
+        1796100840000,
+        67
+      ],
+      [
+        1796100960000,
+        64
+      ],
+      [
+        1796101080000,
+        80
+      ],
+      [
+        1796101200000,
+        64
+      ],
+      [
+        1796101320000,
+        64
+      ],
+      [
+        1796101440000,
+        62
+      ],
+      [
+        1796101560000,
+        61
+      ],
+      [
+        1796101680000,
+        63
+      ],
+      [
+        1796101800000,
+        65
+      ],
+      [
+        1796101920000,
+        66
+      ],
+      [
+        1796102040000,
+        71
+      ],
+      [
+        1796102160000,
+        68
+      ],
+      [
+        1796102280000,
+        66
+      ],
+      [
+        1796102400000,
+        68
+      ],
+      [
+        1796102520000,
+        69
+      ],
+      [
+        1796102640000,
+        65
+      ],
+      [
+        1796102760000,
+        78
+      ],
+      [
+        1796102880000,
+        61
+      ],
+      [
+        1796103000000,
+        83
+      ],
+      [
+        1796103120000,
+        84
+      ],
+      [
+        1796103240000,
+        86
+      ],
+      [
+        1796103360000,
+        90
+      ],
+      [
+        1796103480000,
+        91
+      ],
+      [
+        1796103600000,
+        97
+      ],
+      [
+        1796103720000,
+        79
+      ],
+      [
+        1796103840000,
+        65
+      ],
+      [
+        1796103960000,
+        67
+      ],
+      [
+        1796104080000,
+        69
+      ],
+      [
+        1796104200000,
+        64
+      ],
+      [
+        1796104320000,
+        74
+      ],
+      [
+        1796104440000,
+        91
+      ],
+      [
+        1796104560000,
+        111
+      ],
+      [
+        1796104680000,
+        136
+      ],
+      [
+        1796104800000,
+        139
+      ],
+      [
+        1796104920000,
+        143
+      ],
+      [
+        1796105040000,
+        145
+      ],
+      [
+        1796105160000,
+        141
+      ],
+      [
+        1796105280000,
+        145
+      ],
+      [
+        1796105400000,
+        142
+      ],
+      [
+        1796105520000,
+        142
+      ],
+      [
+        1796105640000,
+        143
+      ],
+      [
+        1796105760000,
+        141
+      ],
+      [
+        1796105880000,
+        144
+      ],
+      [
+        1796106000000,
+        144
+      ],
+      [
+        1796106120000,
+        144
+      ],
+      [
+        1796106240000,
+        147
+      ],
+      [
+        1796106360000,
+        145
+      ],
+      [
+        1796106480000,
+        146
+      ],
+      [
+        1796106600000,
+        145
+      ],
+      [
+        1796106720000,
+        147
+      ],
+      [
+        1796106840000,
+        147
+      ],
+      [
+        1796106960000,
+        143
+      ],
+      [
+        1796107080000,
+        151
+      ],
+      [
+        1796107200000,
+        150
+      ],
+      [
+        1796107320000,
+        148
       ]
     ]
   },
   "training_readiness": [
+    {
+      "userProfilePK": 48013387,
+      "calendarDate": "2026-12-01",
+      "timestamp": "2026-12-01T06:41:39.0",
+      "timestampLocal": "2026-12-01T17:41:39.0",
+      "deviceId": 3403878522,
+      "level": "MODERATE",
+      "feedbackLong": "MOD_RT_MOD_SS_GOOD_WORKOUT_COMPLETED",
+      "feedbackShort": "RECOVERY_IN_PROGRESS",
+      "score": 66,
+      "sleepScore": 82,
+      "sleepScoreFactorPercent": 74,
+      "sleepScoreFactorFeedback": "GOOD",
+      "recoveryTime": 1280,
+      "recoveryTimeFactorPercent": 66,
+      "recoveryTimeFactorFeedback": "MODERATE",
+      "acwrFactorPercent": 87,
+      "acwrFactorFeedback": "GOOD",
+      "acuteLoad": 822,
+      "stressHistoryFactorPercent": 76,
+      "stressHistoryFactorFeedback": "GOOD",
+      "hrvFactorPercent": 96,
+      "hrvFactorFeedback": "GOOD",
+      "hrvWeeklyAverage": 46,
+      "sleepHistoryFactorPercent": 62,
+      "sleepHistoryFactorFeedback": "MODERATE",
+      "validSleep": true,
+      "inputContext": "AFTER_POST_EXERCISE_RESET",
+      "primaryActivityTracker": true,
+      "recoveryTimeChangePhrase": "REACHED_ZERO"
+    },
     {
       "userProfilePK": 48013387,
       "calendarDate": "2026-12-01",
@@ -24834,7 +26427,7 @@
     "mostRecentVO2Max": {
       "userId": 48013387,
       "generic": {
-        "calendarDate": "2026-11-30",
+        "calendarDate": "2026-12-01",
         "vo2MaxPreciseValue": 52.5,
         "vo2MaxValue": 52.0,
         "fitnessAge": null,
@@ -24846,21 +26439,21 @@
       "cycling": null,
       "heatAltitudeAcclimation": {
         "calendarDate": "2026-12-01",
-        "altitudeAcclimationDate": "2026-11-30",
-        "previousAltitudeAcclimationDate": "2026-11-30",
-        "heatAcclimationDate": "2026-11-30",
+        "altitudeAcclimationDate": "2026-12-01",
+        "previousAltitudeAcclimationDate": "2026-12-01",
+        "heatAcclimationDate": "2026-12-01",
         "previousHeatAcclimationDate": "2026-11-30",
         "altitudeAcclimation": 0,
         "previousAltitudeAcclimation": 0,
-        "heatAcclimationPercentage": 95,
+        "heatAcclimationPercentage": 96,
         "previousHeatAcclimationPercentage": 95,
-        "heatTrend": "ACCLIMATIZED",
+        "heatTrend": "ACCLIMATIZING",
         "altitudeTrend": null,
         "currentAltitude": 0,
         "previousAltitude": 0,
         "acclimationPercentage": 0,
         "previousAcclimationPercentage": 0,
-        "altitudeAcclimationLocalTimestamp": "2026-12-01T00:02:46.0"
+        "altitudeAcclimationLocalTimestamp": "2026-12-01T17:41:39.0"
       }
     },
     "mostRecentTrainingLoadBalance": {
@@ -24869,7 +26462,7 @@
         "3403878522": {
           "calendarDate": "2026-12-01",
           "deviceId": 3403878522,
-          "monthlyLoadAerobicLow": 1516.7517,
+          "monthlyLoadAerobicLow": 1618.0654,
           "monthlyLoadAerobicHigh": 1246.9116,
           "monthlyLoadAnaerobic": 103.14108,
           "monthlyLoadAerobicLowTargetMin": 502,
@@ -24899,7 +26492,7 @@
           "sinceDate": "2026-11-18",
           "weeklyTrainingLoad": null,
           "trainingStatus": 4,
-          "timestamp": 1796063095000,
+          "timestamp": 1796107299000,
           "deviceId": 3403878522,
           "loadTunnelMin": null,
           "loadTunnelMax": null,
@@ -24911,14 +26504,14 @@
           "trainingStatusFeedbackPhrase": "MAINTAINING_2",
           "trainingPaused": false,
           "acuteTrainingLoadDTO": {
-            "acwrPercent": 38,
+            "acwrPercent": 42,
             "acwrStatus": "OPTIMAL",
             "acwrStatusFeedback": "FEEDBACK_2",
-            "dailyTrainingLoadAcute": 693,
-            "maxTrainingLoadChronic": 1096.5,
-            "minTrainingLoadChronic": 584.8000000000001,
-            "dailyTrainingLoadChronic": 731,
-            "dailyAcuteChronicWorkloadRatio": 0.9
+            "dailyTrainingLoadAcute": 822,
+            "maxTrainingLoadChronic": 1131.0,
+            "minTrainingLoadChronic": 603.2,
+            "dailyTrainingLoadChronic": 754,
+            "dailyAcuteChronicWorkloadRatio": 1.0
           },
           "primaryTrainingDevice": true
         }
@@ -24943,7 +26536,7 @@
     "calendarDate": "2026-12-01",
     "time5K": 1286,
     "time10K": 2737,
-    "timeHalfMarathon": 6127,
-    "timeMarathon": 13522
+    "timeHalfMarathon": 6126,
+    "timeMarathon": 13521
   }
 }
